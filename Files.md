@@ -24,7 +24,7 @@ It is a type of player. This AI will know directions of the shapes when it has f
 It is a type of player where it will try and destroy a ship if it has found a ship.
 # AIOptions.VB:-
 The different AI levels.
-#AIPlayer.VB:-
+# AIPlayer.VB:-
 This player can only deply ships, it also has the functionality to generate coordinates and shoot at tiles.
 # AttackResult.VB:-
 It gives result after shot has been made.
@@ -42,7 +42,7 @@ It returns the result of attack.
 The SeaGrid is  grid upon which the ships are deployed and it is viewable via ISeaGrid interface as a read only grid. This can be used in conjuncture with the SeaGridAdapter to mask the position of the ships.
 # SeaGridAdapter.VB:-
 The SeaGridAdapter allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
-#Ship.VB:-
+# Ship.VB:-
 A Ship has all the details about itself. For example the shipname, size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed.
 # ShipName.VB:-
 Includes name of all ships in game.
