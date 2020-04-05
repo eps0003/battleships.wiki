@@ -1,3 +1,5 @@
+# Gameplay
+
 ## Pre-game
 Before the game begins, you must choose where you want to place your ships. The position of ships is completely up to you.
 
