@@ -1,4 +1,4 @@
-# User Interface
+
 
 ## Main Screen
 <img width="563" alt="Screen Shot 2020-03-30 at 1 21 36 pm" src="https://user-images.githubusercontent.com/62002256/77869690-25e4e580-728b-11ea-927f-e8985fad6236.png">
