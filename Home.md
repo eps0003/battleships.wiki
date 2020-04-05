@@ -1,8 +1,8 @@
-# Battleships
+## Battleships
 
 Blast away your opponents in Battleships, a 2D turn-based action game inspired by the classic board game. Available on Windows and Mac.
 
-## Team 01
+### Team 01
 Jordan Epstein – 102747419  
 Yash Nileshkumar Jariwala – 102649625  
 Priyam Jain – 102656531  
