@@ -1,6 +1,6 @@
 ## Asset Types
-1. Warrior
-2. Background
+*  Warrior
+*  Background
 
 ### Warrior
 *  Warrior image
