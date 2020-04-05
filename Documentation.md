@@ -207,8 +207,33 @@ BattleShipsGame.vb
 * AddShip(ByVal row As Integer, ByVal col As Integer, ByVal direction As Direction, ByVal newShip As Ship):- AddShip add a ship to the SeaGrid.
 * HitTile(ByVal row As Integer, ByVal col As Integer):- HitTile hits a tile at a row/col, and whatever tile has been hit, a result will be displayed.
 
+## Ship.vb 
+* Ship:- A Ship has all the details about itself. For example the shipname, size, number of hits taken and the location. It's able to add tiles, remove, hits taken and if its deployed and destroyed.
+* Name:- The type of ship.
+* Size:- The number of cells that this ship occupies.
+* Hits():- The number of hits that the ship has taken.
+* Row():- The row location of the ship.
+* Column():- The column location of the ship.
+* Direction():- The direction of the ship.
+* New(ByVal ship As ShipName):- Gets the ship size from the enumarator.
+* AddTile(ByVal tile As Tile):- Add tile adds the ship tile.
+* Remove():- Remove clears the tile back to a sea tile.
+* IsDeployed():- IsDeployed returns if the ships is deployed, if its deplyed it has more than 0 tiles.
+* Deployed(ByVal direction As Direction, ByVal row As Integer, ByVal col As Integer):- Record that the ship is now deployed.
+
 ## ShipName.vb
 * ShipName:- The names of all of the ships in the gam.
+
+## Tile.vb
+* Tile:- Tile knows its location on the grid, if it is a ship and if it has been shot before.
+* Shot():- Indicate if the tile has been shot.
+* Row():-  The row of the tile in the grid.
+* Column():- The column of the tile in the grid.
+* Ship():- Ship allows for a tile to check if there is ship and add a ship to a tile.
+* New(ByVal row As Integer, ByVal col As Integer, ByVal ship As Ship):- The tile constructor will know where it is on the grid, and is its a ship.
+* ClearShip:- Clearship will remove the ship from the tile.
+* View():- View is able to tell the grid what the tile is.
+* Shoot():- Shoot allows a tile to be shot at, and if the tile has been hit before it will give an error.
 
 ## TileView.vb
 * TileView:- The values that are visable for a given tile.
@@ -216,3 +241,4 @@ BattleShipsGame.vb
 * Miss:- The viewer knows that site was attacked but nothing was hit.
 * Ship:- The viewer can see a ship at this site.
 * Hit:- The viewer knows that the site was attacked and something was hit.
+
