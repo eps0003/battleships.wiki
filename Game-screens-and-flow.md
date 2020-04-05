@@ -1,4 +1,4 @@
-# Game Screens and flow
+
 ## **Menu**
 
 <img width="718" alt="Screen Shot 2020-03-24 at 4 59 03 PM" src="https://user-images.githubusercontent.com/61993321/77393288-d2891800-6df0-11ea-85e0-e3316f4c2166.png">
