@@ -1,4 +1,4 @@
-## DeploymentController.vb
+## DeploymentController.vbb
 * DeploymentController:- The DeploymentController controls the players' actions during the deployment phase.
 * HandleDeploymentInput():- Handles user input for the Deployment phase of the game. Involves selecting the ships, deploying ships, changing the direction of the ships to add, randomising deployment, end then ending deployment.
 * DoDeployClick():- The user has clicked somewhere on the screen, check if it is a deployment and deploy the current ship if that is the case. If the click is in the grid it deploys to the selected location with the indicated direction.
