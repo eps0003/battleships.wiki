@@ -1,6 +1,6 @@
 
 
-## DeploymentController.VBb
+## DeploymentController.VB
 It controls the player actions during the deployment phase. It also handles user input for the deployment phase of the game. It Involves selecting ships, deploying shapes changing the direction of the ships to add, randomising  deployment, end then ending deployment.
 
 ## DiscoveryController.VB
